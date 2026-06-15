@@ -1,0 +1,19 @@
+{
+  "name": "data-engineering-team",
+  "version": "0.2.0",
+  "description": "A team of 11 specialized data engineering roles (Architect, Pipeline, dbt, SQL/Platform, PySpark, Explainer, Reviewer, SRE, FinOps, Governance, Advisor) that share common engineering rules and an education mode. Covers Snowflake, Databricks, Athena, dbt, Airflow, Dagster, Spark, and Delta/Parquet.",
+  "author": {
+    "name": "Data Engineering Team"
+  },
+  "keywords": [
+    "data-engineering",
+    "dbt",
+    "airflow",
+    "dagster",
+    "pyspark",
+    "snowflake",
+    "databricks",
+    "athena",
+    "delta-lake"
+  ]
+}

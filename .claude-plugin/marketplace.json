@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "de-team-marketplace",
+  "version": "1.0.0",
+  "description": "Marketplace hosting the Data Engineering Team plugin — 11 specialized data engineering roles with shared Golden Rules, Medallion architecture, and education mode.",
+  "owner": {
+    "name": "Data Engineering Team"
+  },
+  "plugins": [
+    {
+      "name": "data-engineering-team",
+      "description": "A team of 11 specialized data engineering roles (Architect, Pipeline, dbt, SQL/Platform, PySpark, Explainer, Reviewer, SRE, FinOps, Governance, Advisor) sharing seven Golden Rules and an education mode. Covers Snowflake, Databricks, Athena, dbt, Airflow, Dagster, Spark, and Delta/Parquet with Medallion (Bronze/Silver/Gold) layering.",
+      "source": "./plugins/data-engineering-team",
+      "category": "development"
+    }
+  ]
+}
